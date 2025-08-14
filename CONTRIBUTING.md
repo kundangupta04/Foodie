@@ -1,4 +1,4 @@
-## 🧑‍💻 Contributing
+### 🧑‍💻 Contributing
 
 Welcome! 👋
 We're excited you're here and interested in contributing to **Foodie**, a simple and helpful MERN Project.
@@ -65,6 +65,5 @@ If you're stuck or unsure, feel free to open an issue or ask in a discussion. We
 
 ---
 
-Let’s build something useful and open together. 💡
+Let’s build something useful and open together.💡
 Happy coding!
-
